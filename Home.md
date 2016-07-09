@@ -1,3 +1,4 @@
+![MakerWear modules](https://www.dropbox.com/s/6v9uvd5hwrk0oi7/IMG_4213.JPG?dl=0)
 Welcome to MakerWear - an open-source modular construction kit for young kids and novices to create wearable electronics.
 
 This wiki is the main source of documentation for developers working with (or contributing to) the MakerWear project.
