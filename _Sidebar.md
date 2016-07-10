@@ -1,0 +1,5 @@
+* [Action](https://github.com/myjeeed/MakerWear/wiki/Modules#action)
+* [Sensor](https://github.com/myjeeed/MakerWear/wiki/Modules#sensor)
+* [Modifier](https://github.com/myjeeed/MakerWear/wiki/Modules#modifier)
+* [Power](https://github.com/myjeeed/MakerWear/wiki/Modules#power)
+* [Other](https://github.com/myjeeed/MakerWear/wiki/Modules#other)
