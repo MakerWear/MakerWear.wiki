@@ -1,7 +1,7 @@
 ## Action
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
-| [SingleLight](https://github.com/myjeeed/MakerWear/tree/master/Modules/Action/SingleLight) |mpne or two sentence description, one or two sentence description | 1 x Analog | 3 x Analog |
+| [SingleLight](https://github.com/myjeeed/MakerWear/tree/master/Modules/Action/SingleLight) |mpne or two sentence description, one or two sentence description | Analog | Analog |
 | MultiColorLight | | | |
 | LightBar | | | |
 | SoundMaker | | | |
