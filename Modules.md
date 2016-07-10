@@ -1,7 +1,7 @@
 ## Action
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
-| SimpleLight | one or two sentence description, one or two sentence description | 1 x Analog | 3 x Analog |
+| [SingleLight](https://github.com/myjeeed/MakerWear/tree/master/Modules/Action/SingleLight) |mpne or two sentence description, one or two sentence description | 1 x Analog | 3 x Analog |
 | MultiColorLight | | | |
 | LightBar | | | |
 | SoundMaker | | | |
@@ -13,7 +13,7 @@
 
 ---
 
-## Sensor
+### Sensor
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
 | MotionDetector | | | |
@@ -29,7 +29,7 @@
 
 ---
 
-## Modifier
+### Modifier
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
 | Threshold | | | |
@@ -42,14 +42,14 @@
 
 ---
 
-## Power
+### Power
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- | :-- |
 | Power | | | |
 
 ---
 
-## Other
+### Other
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
 | DIY | | | |
