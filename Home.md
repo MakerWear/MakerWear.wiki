@@ -1,3 +1,4 @@
+![MakerWear Modules](https://github.com/myjeeed/MakerWear/blob/master/Common/Wiki/images/header.JPG)
 
 Welcome to MakerWear - an open-source modular construction kit for young kids and novices to create wearable electronics.
 
