@@ -6,7 +6,7 @@
 ** [[Modules#other|Other]]
 * [[Sockets|Sockets]]
 ** [[Sockets#case|Case]]
-** [[Sockets#connections|Connections]]
+** [[Sockets#wiring|Wiring]]
 ** [[Sockets#battery|Battery]]
 * [[Contributing|Contributing]]
 ** [[Contributing/ATtiny85|ATtiny-based Modules]]
