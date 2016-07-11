@@ -25,3 +25,7 @@
 **** [[ATmega328#wiring|Bootloader]]
 **** [[ATmega328#wiring|Wiring]]
 **** [[ATmega328#shield|Shield]]
+** [[Contributing/Connections|Connections]]
+*** [[Connections#socket|1x3 Module]]
+*** [[Connections#socket|0x6 Module]]
+*** [[Connections#socket|Socket]]
