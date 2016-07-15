@@ -4,3 +4,4 @@ Laser Cutter settings:
 * Modifiers (blue): 100/65/standard and 100/60/2500 and 1000dpi
 * Sensors (black): 100/80/standard and 100/60/2500 and 1000dpi
 * Power (red):
+* Other (orange): 100/45/brighten and 100/55/2500 and 1000dpi
