@@ -3,7 +3,7 @@ Action modules contain components that perform some sort of physical action. All
 
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
-| [SingleLight](./tree/master/Modules/Action/SingleLight) | Contains a single color LED that is lit with brightness corresponding to input voltage | 1 x Analog | 3 x Analog |
+| [SingleLight](../tree/master/Modules/Action/SingleLight) | Contains a single color LED that is lit with brightness corresponding to input voltage | 1 x Analog | 3 x Analog |
 | [MultiColorLight](../tree/master/Modules/Action/MultiColorLight) | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White | 1 x Analog | 3 x Analog |
 | [LightBar](../tree/master/Modules/Action/LightBar) | Contains 4 LEDs. A higher input voltage causes more of the LEDs to be turned on | 1 x Analog | 3 x Analog |
 | [SoundMaker](../tree/master/Modules/Action/SoundMaker) | Contains a speaker. Higher input voltages cause musical notes of higher pitches to be played. 7 different notes can be played | 1 x Analog | 3 x Analog |
