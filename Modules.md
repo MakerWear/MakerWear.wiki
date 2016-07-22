@@ -6,11 +6,24 @@ Action modules contain components that perform some sort of physical action. All
 | ![image][square] <br> [SingleLight](../tree/master/Modules/Action/SingleLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 25mA  | Contains a single color LED that is lit with brightness corresponding to input voltage |
 | ![image][square] <br> [MultiColorLight](../tree/master/Modules/Action/MultiColorLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 35mA  | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White |
 
+---
 
 | Module | Details | Description |
 | :--    |  :--    |  :--        |
 | [SingleLight](../tree/master/Modules/Action/SingleLight) <br> ![image][square]| <ul><li> ATtiny85 </li> <li> 1 input 3 output </li> <li> draws 25mA </li> </ul> | Contains a single color LED that is lit with brightness corresponding to input voltage |
 | [MultiColorLight](../tree/master/Modules/Action/MultiColorLight) <br> ![image][square]  | <ul><li> ATtiny85 </li> <li> 1 input 3 output </li> <li> draws 35mA </li> </ul> | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White |
+
+---
+<table>
+<tr>
+<td><img src="https://github.com/myjeeed/MakerWear/blob/master/Common/Wiki/images/black_square.png"> <br> <a href="../tree/master/Modules/Action/SingleLight"> SingleLight </a> </td>
+<td> <ul><li> ATtiny85 </li> <li> 1 input, 3 output </li> <li> draws 25mA </li> </ul> </td>
+</tr> <tr> <td colspan="2"> Contains a single color LED that is lit with brightness corresponding to input voltage </td> </tr>
+<tr>
+<td><img src="https://github.com/myjeeed/MakerWear/blob/master/Common/Wiki/images/black_square.png"> <br> <a href="../tree/master/Modules/Action/MultiColorLight"> MultiColorLight </a> </td>
+<td> <ul><li> ATtiny85 </li> <li> 1 input, 3 output </li> <li> draws 35mA </li> </ul> </td>
+</tr> <tr> <td colspan="2"> Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White </td> </tr>
+</table>
 
 
 | Module | Description | Input Type | Output Type |
