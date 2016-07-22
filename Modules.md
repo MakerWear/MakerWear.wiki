@@ -3,7 +3,7 @@ Action modules contain components that perform some sort of physical action. All
 
 |  Module   |  Description    |
 | :--   |  :--   |
-| ![SingleLight](../blob/master/Common/Wiki/images/black_square.png) <br>  | Contains a single color LED that is lit with brightness corresponding to input voltage |
+| ![SingleLight][square] <br>  | Contains a single color LED that is lit with brightness corresponding to input voltage |
 
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
@@ -69,3 +69,6 @@ These modules do not fit into any of the categories above.
 | [DIY](../tree/master/Modules/Other/Wire) | Has small breadboard on top to allow different sensors and actuators to be attached. Pins for Power, Ground, Input, and Output are provided. | 1 x Analog | 3 x Analog |
 | [Wire](../tree/version-1.2/Modules/Other/Wire) | Composed of two modules; one modules sends input and ground along a wire to another module. Allows for different sockets to be connected. | 1 x Analog | 3 x Analog |
 | [Dummy](../tree/version-1.2/Modules/Other/Dummy) | Passes on the signal by directly connecting outputs to input. | 1 x Analog | 3 x Analog |
+
+
+[square]: (https://github.com/myjeeed/MakerWear/blob/master/Common/Wiki/images/black_square.png)
