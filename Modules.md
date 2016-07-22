@@ -32,6 +32,8 @@ Action modules contain components that perform some sort of physical action. All
 ---
 
 ### Modifier
+Modifier modules take in the input signal and change it, outputting the resulting signal. Some have potentiometers on top to help determine the change. They all take 1 analog input and have 3 analog outputs.
+
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
 | [Threshold](../tree/version-1.2/Modules/Modifier/Threshold) | Outputs HIGH if input value is above a threshold, otherwise it will output LOW. Threshold determined by potentiometer on top. | 1 x Analog | 3 x Analog |
@@ -45,9 +47,11 @@ Action modules contain components that perform some sort of physical action. All
 ---
 
 ### Power
+The power module tells subsequent modules that they can start performing their tasks.
+
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- | :-- |
-| Power | | | |
+| [Power](../tree/version-1.2/Modules/Power) | Outputs a HIGH signal to all surrounding modules. | N/A | 6 x Analog |
 
 ---
 
