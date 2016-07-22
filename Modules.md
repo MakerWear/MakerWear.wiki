@@ -34,10 +34,10 @@ Action modules contain components that perform some sort of physical action. All
 ### Modifier
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
-| [Threshold](../tree/version-1.2/Modules/Modifier/Threshold) | Has a potentiometer on top to determine a threshold voltage. If the input is greater than this threshold the module will output HIGH, otherwise it will output LOW. | 1 x Analog | 3 x Analog |
-| [Inverter](../tree/version-1.2/Modules/Modifier/Inverter) | Inverts the input signal by subtracting it from the HIGH voltage level. | 1 x Analog | 3 x Analog |
-| [Fade](../tree/version-1.2/Modules/Modifier/Inverter) | Starts outputting a fading signal on each rising edge. Duration of fade is determined by a potentiometer on top. | 1 x Analog | 3 x Analog |
-| [VolumeKnob](../tree/version-1.2/Modules/Modifier/VolumeKnob) | Has a potentiometer on top. Turning the potentiometer will vary output signal anywhere between 0 and input value. | 1 x Analog | 3 x Analog |
+| [Threshold](../tree/version-1.2/Modules/Modifier/Threshold) | Outputs HIGH if input value is above a threshold, otherwise it will output LOW. Threshold determined by potentiometer on top. | 1 x Analog | 3 x Analog |
+| [Inverter](../tree/version-1.2/Modules/Modifier/Inverter) | Outputs the inverse of the input. Inverse calculated by subtracting input from HIGH voltage level. | 1 x Analog | 3 x Analog |
+| [Fade](../tree/version-1.2/Modules/Modifier/Inverter) | Outputs a fading signal after each rising edge. Duration of fade is determined by a potentiometer on top. | 1 x Analog | 3 x Analog |
+| [VolumeKnob](../tree/version-1.2/Modules/Modifier/VolumeKnob) | Outputs a voltage between 0 and input value. Determined by potentiometer on top. | 1 x Analog | 3 x Analog |
 | [SquareGenerator](../tree/version-1.2/Modules/Modifier/SquareGenerator) | Outputs a square wave that alternates between 0 and input value. Period of wave is determined by potentiometer on top. | 1 x Analog | 3 x Analog |
 | [SineGenerator](../tree/version-1.2/Modules/Modifier/SineGenerator) | Outputs a sine wave that changes between 0 and input value. Period of wave is determined by potentiometer on top. | 1 x Analog | 3 x Analog |
 | [Counter](../tree/version-1.2/Modules/Modifier/SineGenerator) | Output voltage increases by a set amount every time a falling edge is detected. There are 10 discreet output levels, after the tenth it goes back down to the first level.| 1 x Analog | 3 x Analog |
