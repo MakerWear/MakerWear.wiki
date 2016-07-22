@@ -3,7 +3,18 @@ Action modules contain components that perform some sort of physical action. All
 
 |  Module   |  Description    |
 | :--   |  :--   |
-| ![SingleLight][square] <br>  | Contains a single color LED that is lit with brightness corresponding to input voltage |
+| ![image][square] <br> [SingleLight](../tree/master/Modules/Action/SingleLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 25mA  | Contains a single color LED that is lit with brightness corresponding to input voltage |
+| ![image][square] <br> [MultiColorLight](../tree/master/Modules/Action/MultiColorLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 35mA  | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White |
+
+
+| Module | Details | Description |
+| :--    |  :--    |  :--        |
+| ![image][square] <br> [SingleLight](../tree/master/Modules/Action/SingleLight) | <ul><li> ATtiny85 </li> <li> 1 input 3 output </li> <li> draws 25mA </li> </ul> | Contains a single color LED that is lit with brightness corresponding to input voltage |
+| ![image][square] <br> [MultiColorLight](../tree/master/Modules/Action/MultiColorLight) | <ul><li> ATtiny85 </li> <li> 1 input 3 output </li> <li> draws 35mA </li> </ul> | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White |
+
+
+
+
 
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
@@ -70,5 +81,4 @@ These modules do not fit into any of the categories above.
 | [Wire](../tree/version-1.2/Modules/Other/Wire) | Composed of two modules; one modules sends input and ground along a wire to another module. Allows for different sockets to be connected. | 1 x Analog | 3 x Analog |
 | [Dummy](../tree/version-1.2/Modules/Other/Dummy) | Passes on the signal by directly connecting outputs to input. | 1 x Analog | 3 x Analog |
 
-
-[square]: (https://github.com/myjeeed/MakerWear/blob/master/Common/Wiki/images/black_square.png)
+[square]: https://github.com/myjeeed/MakerWear/blob/master/Common/Wiki/images/black_square.png
