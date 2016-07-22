@@ -16,18 +16,20 @@ Action modules contain components that perform some sort of physical action. All
 ---
 
 ### Sensor
+Sensor modules contain components to detect physical behaviors and turn them into electronic signals. All sensor modules contain one analog input and three analog outputs. In most modules, the input value is used to scale the range of the sensor. When a sensor is detecting the highest value possible, its output will be equal to the input. The ColorDetector and TemperatureSensor use their input value differently, and are exceptions to this.
+
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
-| MotionDetector | | | |
-| ColorDetector | | | |
-| DistanceSensor | | | |
-| TiltSensor | | | |
-| ImpactSensor | | | |
-| Button | | | |
-| LightSensor | | | |
-| SunLightDetector | | | |
-| TemperatureSensor | | | |
-| Receiver | | | |
+| MotionDetector | Contains an accelerometer to detect motion. The output voltage is proportional to the intensity of motion detected. | 1 x Analog | 3 x Analog |
+| ColorDetector | Contains a color sensor and a bright LED to assist sensing. **Note: This module does not use its input to scale the range of output values.** When the input voltage is close to HIGH the LED will turn on and the sensor will detect colors. When it is lower, the module will continually output the last value it detected. The output values for each color corresponds the input voltages for the MultiColorLight, so that the color detected can be displayed using the MultiColorLight module. | 1 x Analog | 3 x Analog |
+| DistanceSensor | Contains two IR LEDs and an IR receiver to detect distance. The output voltage is inversely proportional to the distance detected. (A smaller distance creates a larger output voltage) | 1x Analog | 3 x Analog |
+| TiltSensor | Contains a tilt ball switch. When the switch is triggered, the output voltage is the same as the input voltage. Otherwise, the output is 0. | 1 x Analog | 3 x Analog |
+| ImpactSensor | Contains a vibration sensor (spring based) to detect impacts. The output voltage is proportional to the intensity of the impact. | 1 x Analog | 3 x Analog |
+| Button | Contains a push button. When the button is pressed, the output voltage is the same as the input voltage. Otherwise, the output is 0.| 1 x Analog | 3 x Analog |
+| LightSensor | Contains a photoresistor to detect light. The output voltage is proportional to the intensity of the light detected| 1 x Analog | 3 x Analog |
+| SunLightDetector | Contains a UV light detecter to detect sunlight. The output voltage is proportional to the intensity of the sunlight detected | 1 x Analog | 3 x Analog |
+| TemperatureSensor | Contains an IR temperature reader to detected temperature. **Note: This module does not use its input to scale the range of output values.** When the input value is close to 0, the module does nothing and outputs 0. For all other input values, it outputs a voltage corresponding to the current temperature. Output voltages are mapped to temperatures from 32°F to 150°F. | 1 x Analog | 3 x Analog |
+| Receiver | Contains an IR receiver to read values transmitted from Sender module. **Note: This module does not use its input to scale the range of output values.** When the input value is close to 0, the module does nothing and outputs 0. For all other input values, it outputs a voltage corresponding to the value received from the sender. If it stops receiving data from the sender, it will continually output the last value received. | 1 x Analog | 3 x Analog |
 
 ---
 
