@@ -1,6 +1,10 @@
 ## Action
 Action modules contain components that perform some sort of physical action. All action modules take in 1 analog input, use that input to perform an action, and propagate the input signal unchanged to 3 analog outputs. 
 
+|  Module   |  Description    |
+| :--   |  :--   |
+| ![SingleLight](../blob/master/Common/Wiki/images/black_square.png) <br>  | Contains a single color LED that is lit with brightness corresponding to input voltage |
+
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
 | [SingleLight](../tree/master/Modules/Action/SingleLight) | Contains a single color LED that is lit with brightness corresponding to input voltage | 1 x Analog | 3 x Analog |
