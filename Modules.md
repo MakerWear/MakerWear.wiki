@@ -9,8 +9,8 @@ Action modules contain components that perform some sort of physical action. All
 | [SoundMaker](../tree/master/Modules/Action/SoundMaker) | Contains a speaker. Higher input voltages cause musical notes of higher pitches to be played. 7 different notes can be played | 1 x Analog | 3 x Analog |
 | [Vibration](../tree/master/Modules/Action/Vibration) | Contains a vibration motor. Higher input voltages increases the intensity of vibration | 1 x Analog | 3 x Analog |
 | [Spinner](../tree/master/Modules/Action/Spinner) | Contains a DC motor. Higher input voltages increases the speed of rotation | 1 x Analog | 3 x Analog |
-| [Number](../tree/master/Modules/Action/Number) | Contains a 7-segment display. The input voltage is displayed on the display as a number in the range 0 - 9 | 1 x Analog | 3 x Analog |
-| [Sender](../tree/master/Modules/Action/Sender) | Contains an IR LED. The input voltage is transmitted using IR codes that can be picked up by the [Receiver](../tree/master/Modules/Sensor/Receiver) module | 1 x Analog | 3 x Analog |
+| [Number](../tree/version-1.2/Modules/Action/Number) | Contains a 7-segment display. The input voltage is displayed on the display as a number in the range 0 - 9 | 1 x Analog | 3 x Analog |
+| [Sender](../tree/version-1.2/Modules/Action/Sender) | Contains an IR LED. The input voltage is transmitted using IR codes that can be picked up by the [Receiver](../tree/master/Modules/Sensor/Receiver) module | 1 x Analog | 3 x Analog |
 | [Rotator](../tree/master/Modules/Action/Rotator) | Contains a servo motor. The input voltage controls the angle of rotation of the motor | 1 x Analog | 3 x Analog |
 
 ---
