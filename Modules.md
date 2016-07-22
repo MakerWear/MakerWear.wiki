@@ -58,8 +58,10 @@ The power module tells subsequent modules that they can start performing their t
 ---
 
 ### Other
+These modules do not fit into any of the categories above.
+
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
-| DIY | | | |
-| Wire | | | |
-| Dummy | | | |
+| [DIY](../tree/master/Modules/Other/Wire) | Has small breadboard on top to allow different sensors and actuators to be attached. Pins for Power, Ground, Input, and Output are provided. | 1 x Analog | 3 x Analog |
+| [Wire](../tree/version-1.2/Modules/Other/Wire) | Composed of two modules; one modules sends input and ground along a wire to another module. Allows for different sockets to be connected. | 1 x Analog | 3 x Analog |
+| [Dummy](../tree/version-1.2/Modules/Other/Dummy) | Passes on the signal by directly connecting outputs to input. | 1 x Analog | 3 x Analog |
