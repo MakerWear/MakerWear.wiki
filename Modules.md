@@ -3,7 +3,7 @@ Action modules contain components that perform some sort of physical action. All
 
 |  Module   |  Description    |
 | :--   |  :--   |
-| [SingleLight](../blob/master/Common/Wiki/images/black_square.png) <br>  | Contains a single color LED that is lit with brightness corresponding to input voltage |
+| [SingleLight](../master/Common/Wiki/images/black_square.png) <br>  | Contains a single color LED that is lit with brightness corresponding to input voltage |
 
 | Module | Description | Input Type | Output Type |
 | :-- | :-- | :-- | :-- |
