@@ -5,7 +5,7 @@ Welcome to MakerWear - an open-source modular construction kit for young kids an
 This wiki is the main source of documentation for developers working with (or contributing to) the MakerWear project.
 
 ---
-# [Modules](../Modules)
+# [Modules](../wiki/Modules)
 Almost every module has one input and three outputs, except the Power module which has 6 outputs and provides power to all connected modules.
 
 
