@@ -3,8 +3,8 @@ Action modules contain components that perform some sort of physical action. All
 
 |  Module   |  Description    |
 | :--   |  :--   |
-| ![image][square] <br> [SingleLight](../tree/master/Modules/Action/SingleLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 25mA  | Contains a single color LED that is lit with brightness corresponding to input voltage |
-| ![image][square] <br> [MultiColorLight](../tree/master/Modules/Action/MultiColorLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 35mA  | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White |
+| ![image][square] <br> [SingleLight](../tree/master/Common/Wiki/images/Action/SingleLightRed.png) <br> - ATtiny85 <br> - 1 x 3 <br> - 25mA  | Contains a single color LED that is lit with brightness corresponding to input voltage |
+| ![image][square] <br> [MultiColorLight](../tree/master/Common/Wiki/images/MultiColorLight) <br> - ATtiny85 <br> - 1 x 3 <br> - 35mA  | Contains a multicolor (RGB) LED. Different input voltages correspond to different colors. As the voltage increases from 0 to 5V, colors are displayed in the following order: Blue, Cyan, Green, Orange, Red, Purple, White |
 
 ---
 
